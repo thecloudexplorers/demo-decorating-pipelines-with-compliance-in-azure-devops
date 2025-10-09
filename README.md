@@ -3,6 +3,13 @@
 Demonstration and hands on material for the session Decorating Pipelines with Compliance in Azure DevOps.
 Link to the session: [.NET Assemble - Decorating Pipelines with Compliance in Azure DevOps](https://netassemble.mstack.nl/#DecoratingPipelineswithComplianceinAzureDevOps)
 
+## Session description
+
+Decorating Pipelines with Compliance in Azure DevOps
+Get ready to peek behind the CI/CD curtain! In this fun, educational, and interactive session, we’ll explore the power of pipeline decorators in Azure DevOps, one of the platform’s most underrated governance features. You’ll learn how to inject compliance and security steps directly into your organization’s pipelines without changing a single line of YAML. Through a live demo, I will show you how to create your own decorator extension to automatically enforce critical validations like malware protection, static code analysis, and policy checks. Whether you're managing a few pipelines or hundreds, decorators help you scale governance and shift security left, without slowing your teams down. By the end, you’ll walk away with practical knowledge, hands-on examples, and a fresh dose of inspiration to bring automation magic into every pipeline across your organization.
+
+## Step-by-step guide
+
 If you are looking for a step-by-step guide, please check out the initial blog post [here](https://www.devjev.nl/posts/2024/i-am-in-your-pipeline-decorating-it-with-compliance/).
 
 ## Prerequisites
